@@ -1,0 +1,361 @@
+{
+  "id": 12464,
+  "seed": 203364,
+  "checks": [
+    {
+      "name": "Q1 音轨采样数与帧数",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Q2 固化独立真值",
+      "ok": true,
+      "detail": [
+        {
+          "frame": 0,
+          "bpm": 120,
+          "peakHz": 445,
+          "active": 50
+        },
+        {
+          "frame": 192,
+          "bpm": 120,
+          "peakHz": 105,
+          "active": 54
+        },
+        {
+          "frame": 383,
+          "bpm": 120,
+          "peakHz": 152,
+          "active": 0
+        }
+      ]
+    },
+    {
+      "name": "V4 1440 F0 逐频段径向映射",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "V1 1440 F0 画面与控件",
+      "ok": true,
+      "detail": {
+        "ink": 49461,
+        "ok": true,
+        "readings": [
+          120,
+          445,
+          50
+        ]
+      }
+    },
+    {
+      "name": "Q3 1440 F0 DFT 及 UI",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "V4 1440 F192 逐频段径向映射",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "V1 1440 F192 画面与控件",
+      "ok": true,
+      "detail": {
+        "ink": 47290,
+        "ok": true,
+        "readings": [
+          120,
+          105,
+          54
+        ]
+      }
+    },
+    {
+      "name": "Q3 1440 F192 DFT 及 UI",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "V4 1440 F383 逐频段径向映射",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "V1 1440 F383 画面与控件",
+      "ok": true,
+      "detail": {
+        "ink": 49425,
+        "ok": true,
+        "readings": [
+          120,
+          152,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Q3 1440 F383 DFT 及 UI",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "V2 三帧异构 1440",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "V4 1280 F0 逐频段径向映射",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "V1 1280 F0 画面与控件",
+      "ok": true,
+      "detail": {
+        "ink": 46710,
+        "ok": true,
+        "readings": [
+          120,
+          445,
+          50
+        ]
+      }
+    },
+    {
+      "name": "Q3 1280 F0 DFT 及 UI",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "V4 1280 F192 逐频段径向映射",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "V1 1280 F192 画面与控件",
+      "ok": true,
+      "detail": {
+        "ink": 48149,
+        "ok": true,
+        "readings": [
+          120,
+          105,
+          54
+        ]
+      }
+    },
+    {
+      "name": "Q3 1280 F192 DFT 及 UI",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "V4 1280 F383 逐频段径向映射",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "V1 1280 F383 画面与控件",
+      "ok": true,
+      "detail": {
+        "ink": 46854,
+        "ok": true,
+        "readings": [
+          120,
+          152,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Q3 1280 F383 DFT 及 UI",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "V2 三帧异构 1280",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "U1 调音面板",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "U4 调音时画面触点可见 1440",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "U4 调音时画面触点可见 1280",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "U4 调音时画面触点可见 390",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "U2 隐藏调音面板",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "U3 自然播放至结尾",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F1 静音播放和暂停",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F2 下一帧",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F3 上一帧",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F4 毫秒跳转",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F5 场景切换",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "V3 切回无残影",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "V5 静音后所有径向柱回到底长",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Q4 空混音",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F6 下界",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F7 上界",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S1 左右回声的起始采样",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "S2 光环跟随延迟",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F8 参数不移动播放头",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F9a 一键复位状态",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F9b 一键复位画面",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F9c 一键复位声轨",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F10 独立离线同帧",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F11 无设备播放",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F12 console / pageerror / 外链",
+      "ok": true,
+      "detail": []
+    }
+  ],
+  "frames": [
+    {
+      "width": 1440,
+      "frame": 0,
+      "bpm": 120,
+      "peakHz": 445,
+      "active": 50,
+      "hash": "7cfd396e827409ded0c760d30e1a1605763b0ea11bb4c9f9e667101ce7787ff1"
+    },
+    {
+      "width": 1440,
+      "frame": 192,
+      "bpm": 120,
+      "peakHz": 105,
+      "active": 54,
+      "hash": "12336f6bcfc9e26bf872d6f46a1a0f2ef31d874334eebaf9e2e3b1d1df40fb46"
+    },
+    {
+      "width": 1440,
+      "frame": 383,
+      "bpm": 120,
+      "peakHz": 152,
+      "active": 0,
+      "hash": "ec67850016a2ee1c32277748e51e18f7a99a6bf1366452dcd3f6b777d9aade39"
+    },
+    {
+      "width": 1280,
+      "frame": 0,
+      "bpm": 120,
+      "peakHz": 445,
+      "active": 50,
+      "hash": "d7fb20c07e4bfda2a0fc423c43607efe2103738c5241933cf445c586d516280f"
+    },
+    {
+      "width": 1280,
+      "frame": 192,
+      "bpm": 120,
+      "peakHz": 105,
+      "active": 54,
+      "hash": "ce41a1233ecf3dc7193c87471b7035ea4b6052a2e3a7d735485e65d5fa57d6e6"
+    },
+    {
+      "width": 1280,
+      "frame": 383,
+      "bpm": 120,
+      "peakHz": 152,
+      "active": 0,
+      "hash": "5f0de76401936406b591ff0e9d28b8f0a62d65705dcab85e86ef6cd4e38baaae"
+    }
+  ],
+  "errors": [],
+  "pass": true,
+  "browser": "159.0.8154.113"
+}
